@@ -1,7 +1,6 @@
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* Local Cebu clock in the header */
   const clock = document.querySelector("[data-clock]");
   if (clock) {
     const fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit", timeZone: "Asia/Manila" });
@@ -10,7 +9,6 @@
     setInterval(tick, 1000);
   }
 
-  /* Smooth scrolling (Lenis) */
   let lenis = null;
   if (!reduce && window.Lenis) {
     lenis = new Lenis({ duration: 1.15, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)) });
@@ -30,7 +28,6 @@
     });
   }
 
-  /* Split text into words for the reveal (keeps inline tags like <em>) */
   const splitWords = root => {
     let wi = 0;
     const walk = node => {
@@ -56,7 +53,6 @@
   const splits = document.querySelectorAll("[data-split]");
   if (!reduce) splits.forEach(splitWords);
 
-  /* Scroll reveal */
   const items = document.querySelectorAll(".reveal, [data-split], .hero__title");
   if (reduce || !("IntersectionObserver" in window)) {
     items.forEach(el => el.classList.add("is-in"));
@@ -69,7 +65,6 @@
     items.forEach(el => io.observe(el));
   }
 
-  /* Count-up for stats */
   const counters = document.querySelectorAll("[data-count]");
   if (!reduce && "IntersectionObserver" in window) {
     const co = new IntersectionObserver(entries => {
@@ -88,7 +83,6 @@
     counters.forEach(el => co.observe(el));
   }
 
-  /* Cursor-following image preview on the works list */
   const peek = document.querySelector(".peek");
   const canHover = matchMedia("(hover: hover) and (pointer: fine)").matches;
   if (peek && canHover && !reduce) {
@@ -114,7 +108,6 @@
     addEventListener("mousemove", e => { x = e.clientX; y = e.clientY; }, { passive: true });
   }
 
-  /* Card stack: tilt toward the pointer */
   const stack = document.querySelector(".stack__inner");
   if (stack && canHover && !reduce) {
     addEventListener("mousemove", e => {
@@ -125,7 +118,6 @@
     }, { passive: true });
   }
 
-  /* Scramble effect on nav and bracket links */
   if (!reduce && canHover) {
     const glyphs = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#/[]_";
     document.querySelectorAll(".hdr__nav a, .bracket, .stage__scroll").forEach(el => {
@@ -146,7 +138,6 @@
     });
   }
 
-  /* Mailto contact form */
   const form = document.getElementById("contact-form");
   if (form) {
     form.addEventListener("submit", e => {
