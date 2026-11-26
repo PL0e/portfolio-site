@@ -23,7 +23,9 @@
       const target = id === "#top" ? 0 : document.querySelector(id);
       if (target === null) return;
       e.preventDefault();
-      lenis.scrollTo(target, { offset: id === "#top" ? 0 : -20 });
+      const inArticle = target !== 0 && target.closest(".post__body");
+      const hdr = document.querySelector(".hdr");
+      lenis.scrollTo(target, { offset: id === "#top" ? 0 : inArticle ? -((hdr ? hdr.offsetHeight : 0) + 24) : -20 });
       history.pushState(null, "", id);
     });
   }
