@@ -1,11 +1,6 @@
-/**
- * Blog pages: mobile navigation, table-of-contents highlighting, footer year.
- * (The homepage's script.js expects homepage-only elements, so the blog uses this instead.)
- */
 ;(() => {
   "use strict"
 
-  // ---------- Mobile navigation ----------
   const toggle = document.querySelector(".nav__toggle")
   const menu = document.getElementById("nav-menu")
   if (toggle && menu) {
@@ -29,7 +24,6 @@
     })
   }
 
-  // ---------- Table of contents: highlight the section being read ----------
   const tocLinks = [...document.querySelectorAll(".post__toc a")]
   const sections = tocLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean)
   if (sections.length) {
@@ -60,7 +54,6 @@
     update()
   }
 
-  // ---------- Footer year ----------
   const year = document.getElementById("year")
   if (year) year.textContent = new Date().getFullYear()
 })()
