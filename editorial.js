@@ -150,3 +150,34 @@
     });
   }
 })();
+
+(() => {
+  const tabs = [...document.querySelectorAll('.auto__tabs [role="tab"]')];
+  if (!tabs.length) return;
+  const select = (tab, focus) => {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => select(t));
+    t.addEventListener("keydown", e => {
+      const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (k) { e.preventDefault(); select(tabs[(i + k + tabs.length) % tabs.length], true); }
+      if (e.key === "Home") { e.preventDefault(); select(tabs[0], true); }
+      if (e.key === "End") { e.preventDefault(); select(tabs[tabs.length - 1], true); }
+    });
+  });
+  document.querySelectorAll(".ap__gallery").forEach(g => {
+    const main = g.querySelector(".ap__main img");
+    g.querySelectorAll(".ap__thumbs button").forEach(b => b.addEventListener("click", () => {
+      g.querySelectorAll(".ap__thumbs button").forEach(x => x.classList.toggle("is-on", x === b));
+      main.classList.add("is-swapping");
+      setTimeout(() => { main.src = b.dataset.src; main.alt = b.dataset.alt; main.closest("a").href = b.dataset.src; main.classList.remove("is-swapping"); }, 180);
+    }));
+  });
+})();
