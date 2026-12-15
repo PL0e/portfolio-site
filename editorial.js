@@ -181,3 +181,17 @@
     }));
   });
 })();
+
+(() => {
+  const vids = document.querySelectorAll(".ap__video video");
+  if (!vids.length) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sync = () => vids.forEach(v => {
+    const shown = !v.closest(".ap").hidden;
+    if (shown && !reduce) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+    if (reduce) v.controls = true;
+  });
+  document.querySelectorAll('.auto__tabs [role="tab"]').forEach(t => t.addEventListener("click", () => setTimeout(sync, 0)));
+  document.querySelector(".auto__tabs").addEventListener("keydown", () => setTimeout(sync, 0));
+  sync();
+})();
