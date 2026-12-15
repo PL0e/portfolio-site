@@ -85,7 +85,7 @@
   <header class="hdr">
     <a class="hdr__brand" href="#top" aria-label="Glendell Dia, back to top">GLENDELL</a>
     <nav class="hdr__nav mono" aria-label="Primary">
-      <div><a href="#top">Home</a><a href="#works">Works [22]</a><a href="#automations">Automations [07]</a></div>
+      <div><a href="#top">Home</a><a href="#works">Works [22]</a><a href="#automations">Automations [08]</a></div>
       <div><a href="#about">About</a><a href="#writing">Writing</a></div>
       <div><a href="#contact">Contact</a></div>
     </nav>
@@ -261,19 +261,20 @@
 
     <section class="auto" id="automations" aria-labelledby="auto-title">
       <div class="sec-head sec-head--inv">
-        <h2 class="sec-head__title" data-split id="auto-title">Automations <span class="count mono">(07)</span></h2>
+        <h2 class="sec-head__title" data-split id="auto-title">Automations <span class="count mono">(08)</span></h2>
         <a class="bracket mono" href="https://github.com/PL0e" target="_blank" rel="noopener">[ all repos ]</a>
       </div>
-      <p class="auto__lede">AI workflows that take repetitive work off a team's plate: leads scored and routed, meetings turned into tasks, inboxes sorted, invoices read. Built in <em>Zapier</em> and <em>n8n</em> with Gemini and AI by Zapier.</p>
+      <p class="auto__lede">AI workflows that take repetitive work off a team's plate: leads scored and routed, meetings turned into tasks, AI search visibility tracked, inboxes sorted, invoices read. Built in <em>Zapier</em> and <em>n8n</em> with Gemini and AI by Zapier.</p>
 
       <div class="auto__tabs mono" role="tablist" aria-label="Automation projects">
         <button role="tab" id="at-1" aria-controls="ap-1" aria-selected="true">[01] Lead Router</button>
         <button role="tab" id="at-2" aria-controls="ap-2" aria-selected="false" tabindex="-1">[02] Meeting → Tasks</button>
-        <button role="tab" id="at-3" aria-controls="ap-3" aria-selected="false" tabindex="-1">[03] Shorts Pipeline</button>
-        <button role="tab" id="at-4" aria-controls="ap-4" aria-selected="false" tabindex="-1">[04] Lead Qualifier</button>
-        <button role="tab" id="at-5" aria-controls="ap-5" aria-selected="false" tabindex="-1">[05] Email Triage</button>
-        <button role="tab" id="at-6" aria-controls="ap-6" aria-selected="false" tabindex="-1">[06] Lead Finder</button>
-        <button role="tab" id="at-7" aria-controls="ap-7" aria-selected="false" tabindex="-1">[07] Invoice Reader</button>
+        <button role="tab" id="at-3" aria-controls="ap-3" aria-selected="false" tabindex="-1">[03] AI Search Tracker</button>
+        <button role="tab" id="at-4" aria-controls="ap-4" aria-selected="false" tabindex="-1">[04] Shorts Pipeline</button>
+        <button role="tab" id="at-5" aria-controls="ap-5" aria-selected="false" tabindex="-1">[05] Lead Qualifier</button>
+        <button role="tab" id="at-6" aria-controls="ap-6" aria-selected="false" tabindex="-1">[06] Email Triage</button>
+        <button role="tab" id="at-7" aria-controls="ap-7" aria-selected="false" tabindex="-1">[07] Lead Finder</button>
+        <button role="tab" id="at-8" aria-controls="ap-8" aria-selected="false" tabindex="-1">[08] Invoice Reader</button>
       </div>
 
       <article class="ap" role="tabpanel" id="ap-1" aria-labelledby="at-1">
@@ -328,6 +329,26 @@
 
       <article class="ap" role="tabpanel" id="ap-3" aria-labelledby="at-3" hidden>
         <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot dot--live"></span>Live · client work · n8n · SEO / GEO</p>
+          <h3 class="ap__title">AI Search Visibility Tracker</h3>
+          <p class="ap__desc">Customers now ask ChatGPT, Gemini and Claude "what's the best ___?". I asked AI 35 times to recommend a business in my client's niche. It never named my client, and their biggest competitor came up in about 1 out of 3 answers. So I built a workflow that checks this every Monday.</p>
+          <ol class="ap__flow mono">
+            <li>Every Monday</li><li>Ask AI real customer questions</li><li>Score who gets named</li><li>Website check</li><li>Plain-English email report</li>
+          </ol>
+          <dl class="ap__facts">
+            <div><dt class="mono">Result</dt><dd>The first report already pointed to two clear fixes.</dd></div>
+            <div><dt class="mono">Why it matters</dt><dd>If AI doesn't know a business, it's invisible there, and the owner would never find out.</dd></div>
+          </dl>
+          <a class="bracket mono" href="https://www.linkedin.com/feed/update/urn:li:activity:7536763495040864256/" target="_blank" rel="noopener">[ see the post on linkedin ↗ ]</a>
+        </div>
+        <figure class="ap__video">
+          <video src="assets/video/ai-search-tracker.mp4" poster="assets/img/automations/ai-search-tracker-poster.jpg" width="720" height="900" muted loop playsinline preload="none" aria-label="Animated diagram of the weekly AI search tracker workflow"></video>
+          <figcaption class="mono">Workflow animation from my LinkedIn post</figcaption>
+        </figure>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-4" aria-labelledby="at-4" hidden>
+        <div class="ap__info">
           <p class="ap__badge mono"><span class="dot dot--live"></span>In production · n8n · Python</p>
           <h3 class="ap__title">Daily YouTube Short Pipeline</h3>
           <p class="ap__desc">Runs my own faceless channel. Every day Gemini writes the next Short, a Python quality gate rejects scripts that break the channel rules, I approve from an email button, and the video is built automatically.</p>
@@ -348,7 +369,7 @@
         </div>
       </article>
 
-      <article class="ap" role="tabpanel" id="ap-4" aria-labelledby="at-4" hidden>
+      <article class="ap" role="tabpanel" id="ap-5" aria-labelledby="at-5" hidden>
         <div class="ap__info">
           <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
           <h3 class="ap__title">AI Lead Qualifier</h3>
@@ -366,7 +387,7 @@
         </div>
       </article>
 
-      <article class="ap" role="tabpanel" id="ap-5" aria-labelledby="at-5" hidden>
+      <article class="ap" role="tabpanel" id="ap-6" aria-labelledby="at-6" hidden>
         <div class="ap__info">
           <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
           <h3 class="ap__title">AI Email Triage</h3>
@@ -384,7 +405,7 @@
         </div>
       </article>
 
-      <article class="ap" role="tabpanel" id="ap-6" aria-labelledby="at-6" hidden>
+      <article class="ap" role="tabpanel" id="ap-7" aria-labelledby="at-7" hidden>
         <div class="ap__info">
           <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
           <h3 class="ap__title">AI Lead Finder</h3>
@@ -402,7 +423,7 @@
         </div>
       </article>
 
-      <article class="ap" role="tabpanel" id="ap-7" aria-labelledby="at-7" hidden>
+      <article class="ap" role="tabpanel" id="ap-8" aria-labelledby="at-8" hidden>
         <div class="ap__info">
           <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
           <h3 class="ap__title">AI Invoice Reader</h3>
