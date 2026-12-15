@@ -85,7 +85,7 @@
   <header class="hdr">
     <a class="hdr__brand" href="#top" aria-label="Glendell Dia, back to top">GLENDELL</a>
     <nav class="hdr__nav mono" aria-label="Primary">
-      <div><a href="#top">Home</a><a href="#works">Works [22]</a></div>
+      <div><a href="#top">Home</a><a href="#works">Works [22]</a><a href="#automations">Automations [07]</a></div>
       <div><a href="#about">About</a><a href="#writing">Writing</a></div>
       <div><a href="#contact">Contact</a></div>
     </nav>
@@ -257,6 +257,168 @@
         </ul>
         <a class="bracket mono" href="https://github.com/PL0e" target="_blank" rel="noopener">[ more on github ]</a>
       </div>
+    </section>
+
+    <section class="auto" id="automations" aria-labelledby="auto-title">
+      <div class="sec-head sec-head--inv">
+        <h2 class="sec-head__title" data-split id="auto-title">Automations <span class="count mono">(07)</span></h2>
+        <a class="bracket mono" href="https://github.com/PL0e" target="_blank" rel="noopener">[ all repos ]</a>
+      </div>
+      <p class="auto__lede">AI workflows that take repetitive work off a team's plate: leads scored and routed, meetings turned into tasks, inboxes sorted, invoices read. Built in <em>Zapier</em> and <em>n8n</em> with Gemini and AI by Zapier.</p>
+
+      <div class="auto__tabs mono" role="tablist" aria-label="Automation projects">
+        <button role="tab" id="at-1" aria-controls="ap-1" aria-selected="true">[01] Lead Router</button>
+        <button role="tab" id="at-2" aria-controls="ap-2" aria-selected="false" tabindex="-1">[02] Meeting → Tasks</button>
+        <button role="tab" id="at-3" aria-controls="ap-3" aria-selected="false" tabindex="-1">[03] Shorts Pipeline</button>
+        <button role="tab" id="at-4" aria-controls="ap-4" aria-selected="false" tabindex="-1">[04] Lead Qualifier</button>
+        <button role="tab" id="at-5" aria-controls="ap-5" aria-selected="false" tabindex="-1">[05] Email Triage</button>
+        <button role="tab" id="at-6" aria-controls="ap-6" aria-selected="false" tabindex="-1">[06] Lead Finder</button>
+        <button role="tab" id="at-7" aria-controls="ap-7" aria-selected="false" tabindex="-1">[07] Invoice Reader</button>
+      </div>
+
+      <article class="ap" role="tabpanel" id="ap-1" aria-labelledby="at-1">
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot dot--live"></span>Live · tested · Zapier</p>
+          <h3 class="ap__title">AI Lead Router</h3>
+          <p class="ap__desc">Every quote request is scored 0–100 by AI, logged to a Google Sheets CRM and routed with Paths: hot leads get a reply draft and an instant alert, warm leads a reply draft, cold leads a nurture list.</p>
+          <ol class="ap__flow mono">
+            <li>Google Form</li><li>AI by Zapier score</li><li>Sheets CRM</li><li>Paths</li><li>Gmail draft + alert</li>
+          </ol>
+          <dl class="ap__facts">
+            <div><dt class="mono">Real test</dt><dd>Dental clinic 92 → hot · hardware store 68 → warm · student 5 → cold</dd></div>
+            <div><dt class="mono">Bug found</dt><dd>Empty Path rule sent every lead to cold. Fixed in v2, verified with a fresh run.</dd></div>
+          </dl>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-lead-router-zapier" target="_blank" rel="noopener">[ case study on github ↗ ]</a>
+        </div>
+        <figure class="ap__gallery">
+          <a class="ap__main" href="assets/img/automations/lead-router-02-ai.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/automations/lead-router-02-ai.jpg" alt="AI by Zapier step output: tier hot, score 92, service website design and a reply draft" width="1358" height="589" loading="lazy"><span class="ap__zoom mono">[ full size ↗ ]</span></a>
+          <div class="ap__thumbs">
+            <button class="is-on" data-src="assets/img/automations/lead-router-02-ai.jpg" data-alt="AI by Zapier step output: tier hot, score 92, service website design and a reply draft" aria-label="Show AI step screenshot"><img src="assets/img/automations/lead-router-02-ai.jpg" alt="" width="1358" height="589" loading="lazy"><span class="mono">AI step</span></button>
+            <button data-src="assets/img/automations/lead-router-03-crm.jpg" data-alt="Google Sheets CRM with three leads scored 5, 92 and 68 by the AI" aria-label="Show CRM screenshot"><img src="assets/img/automations/lead-router-03-crm.jpg" alt="" width="1358" height="585" loading="lazy"><span class="mono">CRM</span></button>
+            <button data-src="assets/img/automations/lead-router-01-zap.jpg" data-alt="The full Zap: form, AI, Sheets, Paths, Gmail draft, filter and alert, nurture row" aria-label="Show Zap overview"><img src="assets/img/automations/lead-router-01-zap.jpg" alt="" width="1358" height="588" loading="lazy"><span class="mono">Zap</span></button>
+            <button data-src="assets/img/automations/lead-router-04-nurture.jpg" data-alt="Nurture tab with only the cold lead" aria-label="Show nurture list screenshot"><img src="assets/img/automations/lead-router-04-nurture.jpg" alt="" width="1358" height="585" loading="lazy"><span class="mono">Nurture</span></button>
+            <button data-src="assets/img/automations/lead-router-05-history.jpg" data-alt="Zap history with successful runs" aria-label="Show run history screenshot"><img src="assets/img/automations/lead-router-05-history.jpg" alt="" width="1358" height="588" loading="lazy"><span class="mono">Runs</span></button>
+          </div>
+        </figure>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-2" aria-labelledby="at-2" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot dot--live"></span>Live · tested · Zapier</p>
+          <h3 class="ap__title">AI Meeting Notes → Tasks</h3>
+          <p class="ap__desc">Drop a transcript in a Drive folder. AI writes the summary and decisions, logs the meeting, drafts a recap email, and a loop creates one task per action item with the owner and due date.</p>
+          <ol class="ap__flow mono">
+            <li>Google Docs</li><li>AI by Zapier</li><li>Sheets log</li><li>Gmail recap</li><li>Loop → Google Tasks</li>
+          </ol>
+          <dl class="ap__facts">
+            <div><dt class="mono">Real test</dt><dd>3 meetings → 13 tasks. "By Friday" resolved to the right date from the meeting date.</dd></div>
+            <div><dt class="mono">Bug found</dt><dd>Every task got the whole list as its title. Re-mapped to the per-item field in v2.</dd></div>
+          </dl>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-meeting-notes-to-tasks-zapier" target="_blank" rel="noopener">[ case study on github ↗ ]</a>
+        </div>
+        <figure class="ap__gallery">
+          <a class="ap__main" href="assets/img/automations/meeting-02-tasks.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/automations/meeting-02-tasks.jpg" alt="Google Tasks list with one task per action item, each with owner, due date and source meeting" width="1358" height="589" loading="lazy"><span class="ap__zoom mono">[ full size ↗ ]</span></a>
+          <div class="ap__thumbs">
+            <button class="is-on" data-src="assets/img/automations/meeting-02-tasks.jpg" data-alt="Google Tasks list with one task per action item, each with owner, due date and source meeting" aria-label="Show tasks screenshot"><img src="assets/img/automations/meeting-02-tasks.jpg" alt="" width="1358" height="589" loading="lazy"><span class="mono">Tasks</span></button>
+            <button data-src="assets/img/automations/meeting-01-ai.jpg" data-alt="AI step output with summary, decisions and four action items with due dates" aria-label="Show AI step screenshot"><img src="assets/img/automations/meeting-01-ai.jpg" alt="" width="1358" height="589" loading="lazy"><span class="mono">AI step</span></button>
+            <button data-src="assets/img/automations/meeting-03-log.jpg" data-alt="Meeting log sheet with summaries, decisions and action items" aria-label="Show meeting log screenshot"><img src="assets/img/automations/meeting-03-log.jpg" alt="" width="679" height="295" loading="lazy"><span class="mono">Log</span></button>
+          </div>
+        </figure>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-3" aria-labelledby="at-3" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot dot--live"></span>In production · n8n · Python</p>
+          <h3 class="ap__title">Daily YouTube Short Pipeline</h3>
+          <p class="ap__desc">Runs my own faceless channel. Every day Gemini writes the next Short, a Python quality gate rejects scripts that break the channel rules, I approve from an email button, and the video is built automatically.</p>
+          <dl class="ap__facts">
+            <div><dt class="mono">Result</dt><dd>3,100+ views from the Shorts feed in the channel's first two weeks.</dd></div>
+            <div><dt class="mono">Safety</dt><dd>Token-protected approval webhook, sanitized shell input, human approval before every video.</dd></div>
+          </dl>
+          <a class="bracket mono" href="https://github.com/PL0e/youtube-shorts-automation-n8n" target="_blank" rel="noopener">[ case study on github ↗ ]</a>
+        </div>
+        <div class="ap__diagram" aria-label="Workflow diagram">
+          <ol class="flowchart mono">
+            <li><b>01</b>1 PM schedule<span>pick next idea</span></li>
+            <li><b>02</b>Gemini<span>writes the script</span></li>
+            <li><b>03</b>Quality gate<span>rewrite up to 3×</span></li>
+            <li><b>04</b>Review email<span>approve / skip</span></li>
+            <li><b>05</b>Video build<span>voice · captions · footage</span></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-4" aria-labelledby="at-4" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
+          <h3 class="ap__title">AI Lead Qualifier</h3>
+          <p class="ap__desc">The n8n version of lead routing: a hosted form, a Gemini score with hot/warm/cold tiers and missing-info questions, a Google Sheets CRM row and a Gmail reply draft, with an alert for hot leads.</p>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-lead-qualifier-n8n" target="_blank" rel="noopener">[ workflow on github ↗ ]</a>
+        </div>
+        <div class="ap__diagram" aria-label="Workflow diagram">
+          <ol class="flowchart mono">
+            <li><b>01</b>n8n form<span>quote request</span></li>
+            <li><b>02</b>Gemini<span>score 0-100 + reply</span></li>
+            <li><b>03</b>Sheets CRM<span>one row per lead</span></li>
+            <li><b>04</b>Gmail<span>reply draft</span></li>
+            <li><b>05</b>Hot lead?<span>alert the owner</span></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-5" aria-labelledby="at-5" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
+          <h3 class="ap__title">AI Email Triage</h3>
+          <p class="ap__desc">Every new email is categorized (lead, support, billing, meeting, FYI, spam), prioritized and labeled in Gmail. A reply is drafted in the same thread when one is needed, and everything is logged to Sheets.</p>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-email-triage-n8n" target="_blank" rel="noopener">[ workflow on github ↗ ]</a>
+        </div>
+        <div class="ap__diagram" aria-label="Workflow diagram">
+          <ol class="flowchart mono">
+            <li><b>01</b>Gmail<span>new unread email</span></li>
+            <li><b>02</b>Gemini<span>category · priority</span></li>
+            <li><b>03</b>Labels<span>added in Gmail</span></li>
+            <li><b>04</b>Draft reply<span>in the same thread</span></li>
+            <li><b>05</b>Sheets<span>inbox log</span></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-6" aria-labelledby="at-6" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
+          <h3 class="ap__title">AI Lead Finder</h3>
+          <p class="ap__desc">Type a niche and a city. Gemini with Google Search finds real businesses, n8n reads each website, and the AI scores fit and writes a personal intro that mentions a real detail from the site.</p>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-lead-finder-n8n" target="_blank" rel="noopener">[ workflow on github ↗ ]</a>
+        </div>
+        <div class="ap__diagram" aria-label="Workflow diagram">
+          <ol class="flowchart mono">
+            <li><b>01</b>Form<span>niche · city · offer</span></li>
+            <li><b>02</b>Gemini + Search<span>finds businesses</span></li>
+            <li><b>03</b>Read websites<span>3 at a time</span></li>
+            <li><b>04</b>Gemini<span>fit score + intro</span></li>
+            <li><b>05</b>Sheets<span>leads to review</span></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="ap" role="tabpanel" id="ap-7" aria-labelledby="at-7" hidden>
+        <div class="ap__info">
+          <p class="ap__badge mono"><span class="dot"></span>Workflow template · n8n · Gemini</p>
+          <h3 class="ap__title">AI Invoice Reader</h3>
+          <p class="ap__desc">Upload a PDF or a photo of a receipt. Gemini reads vendor, dates, totals, tax and line items, the workflow checks the math, and a weekly email sums up spending by category.</p>
+          <a class="bracket mono" href="https://github.com/PL0e/ai-invoice-extractor-n8n" target="_blank" rel="noopener">[ workflow on github ↗ ]</a>
+        </div>
+        <div class="ap__diagram" aria-label="Workflow diagram">
+          <ol class="flowchart mono">
+            <li><b>01</b>Upload<span>PDF · JPG · PNG</span></li>
+            <li><b>02</b>Gemini<span>reads the document</span></li>
+            <li><b>03</b>Math checks<span>OK or REVIEW</span></li>
+            <li><b>04</b>Sheets<span>expense row</span></li>
+            <li><b>05</b>Monday email<span>weekly summary</span></li>
+          </ol>
+        </div>
+      </article>
     </section>
 
     <section class="services" id="services" aria-labelledby="services-title">
