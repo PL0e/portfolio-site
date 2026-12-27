@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "docufast",
+    "name": "Docufast",
+    "url": "https://docufast.ai/",
+    "kind": "AI process documentation \u00b7 SEO/GEO",
+    "category": "client"
+  },
+  {
+    "slug": "necann",
+    "name": "NECANN",
+    "url": "https://necann.com/",
+    "kind": "Cannabis B2B convention series",
+    "category": "client"
+  },
+  {
+    "slug": "acerespiratory",
+    "name": "AceRespiratory",
+    "url": "https://www.acerespiratory.com/",
+    "kind": "RT exam-prep site \u00b7 Zoho",
+    "category": "client"
+  },
+  {
+    "slug": "cesafi",
+    "name": "CESAFI",
+    "url": "https://cesafi.ph/",
+    "kind": "Collegiate sports league",
+    "category": "client"
+  },
+  {
+    "slug": "two-brothers-grooming",
+    "name": "Two Brothers Grooming",
+    "url": "https://twobrothersgrooming.com/",
+    "kind": "Shopify store",
+    "category": "client"
+  },
+  {
+    "slug": "standwithus",
+    "name": "StandWithUs",
+    "url": "https://standwithus.com/",
+    "kind": "UI/UX front end \u00b7 WordPress",
+    "category": "client"
+  },
+  {
+    "slug": "elevated-smiles",
+    "name": "Elevated Smiles",
+    "url": "https://belair-dentist.com/",
+    "kind": "Bel Air dentist \u00b7 WordPress",
+    "category": "client"
+  },
+  {
+    "slug": "space-cannon",
+    "name": "Space Cannon",
+    "url": "https://spacecannon.com/",
+    "kind": "Product store \u00b7 Shopify",
+    "category": "client"
+  },
+  {
+    "slug": "mindpulse",
+    "name": "MindPulse",
+    "url": "https://mindpulse-game-design.vercel.app/",
+    "kind": "Daily brain arcade",
+    "category": "concept"
+  },
+  {
+    "slug": "brightpath",
+    "name": "Brightpath Money Coaching",
+    "url": "https://glendellsara.wixsite.com/brightpath-money-coa",
+    "kind": "Wix demo \u00b7 bookings, events, store",
+    "category": "demo"
+  },
+  {
+    "slug": "bangis-fc",
+    "name": "Bangis FC",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/bangis-fc/index.html",
+    "kind": "MMA promotion",
+    "category": "concept"
+  },
+  {
+    "slug": "rallyo",
+    "name": "Rallyo",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/rallyo/index.html",
+    "kind": "Pickleball scoring app",
+    "category": "concept"
+  },
+  {
+    "slug": "hinabi",
+    "name": "Hinabi",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/hinabi/index.html",
+    "kind": "Handwoven goods store",
+    "category": "concept"
+  },
+  {
+    "slug": "glowform",
+    "name": "Glowform",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/glowform/index.html",
+    "kind": "Lighting studio",
+    "category": "concept"
+  },
+  {
+    "slug": "the-daily-brew",
+    "name": "The Daily Brew",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/the-daily-brew/index.html",
+    "kind": "Cebu coffee bar",
+    "category": "concept"
+  },
+  {
+    "slug": "kitchen-line",
+    "name": "Kitchen Line",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/kitchen-line/index.html",
+    "kind": "Pickleball shop",
+    "category": "concept"
+  },
+  {
+    "slug": "tala-shs",
+    "name": "Tala SHS",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/tala-shs/index.html",
+    "kind": "Science high school",
+    "category": "concept"
+  },
+  {
+    "slug": "lucky-lagoon",
+    "name": "Lucky Lagoon",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/lucky-lagoon/index.html",
+    "kind": "Game lobby concept",
+    "category": "concept"
+  },
+  {
+    "slug": "tally",
+    "name": "Tally",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/tally/index.html",
+    "kind": "Scoreboard app",
+    "category": "concept"
+  },
+  {
+    "slug": "orsel",
+    "name": "Orsel",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/orsel/index.html",
+    "kind": "Cognac house",
+    "category": "concept"
+  },
+  {
+    "slug": "ashcombe",
+    "name": "Ashcombe & Vale",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/ashcombe/index.html",
+    "kind": "Leather furniture",
+    "category": "concept"
+  },
+  {
+    "slug": "atelier-lune",
+    "name": "Atelier Lune",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/atelier-lune/index.html",
+    "kind": "Interior studio",
+    "category": "concept"
+  },
+  {
+    "slug": "sable-rue",
+    "name": "Sable & Rue",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/sable-rue/index.html",
+    "kind": "Apothecary",
+    "category": "concept"
+  },
+  {
+    "slug": "jiyuu",
+    "name": "Jiyuu",
+    "url": "file:///C:/Users/glend/Downloads/portfolio-site/projects/jiyuu/index.html",
+    "kind": "Concept site",
+    "category": "concept"
+  },
+  {
+    "slug": "mareva-skin",
+    "name": "Mareva Skin",
+    "url": "https://mareva-skin-demo.myshopify.com",
+    "kind": "Shopify + Klaviyo demo store",
+    "category": "demo",
+    "photo_only": true
+  }
+]
