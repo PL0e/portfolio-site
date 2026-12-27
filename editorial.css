@@ -361,13 +361,22 @@ section { padding: clamp(72px, 10vw, 140px) var(--gutter) 0; scroll-margin-top: 
 .auto__tabs { display: grid; grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .auto__tabs { grid-template-columns: repeat(2, 1fr); } }
 
-/* Slow fan: the original sideways stacked deck turns slowly around its centre */
-@property --fan { syntax: "<angle>"; inherits: true; initial-value: -30deg; }
+/* Page fan: every card is hinged on one shared vertical spine, like pages of an open book,
+   and the whole fan turns slowly around that spine */
+@property --spin { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+.stack { perspective: 2200px; width: min(42vw, 620px); }
 .stack__inner {
-  transform: rotateX(var(--rx, 24deg)) rotateZ(var(--fan));
-  animation: deck-fan 60s linear infinite;
+  transform: rotateX(var(--rx, -12deg)) rotateZ(-10deg) rotateY(var(--spin));
+  animation: page-fan 50s linear infinite;
   transition: none;
 }
 .stack:hover .stack__inner, .stack:focus-within .stack__inner { animation-play-state: paused; }
-@keyframes deck-fan { from { --fan: -30deg; } to { --fan: 330deg; } }
+@keyframes page-fan { to { --spin: 360deg; } }
+.card {
+  left: 50%; top: 50%; width: 62%; aspect-ratio: 5/4; border-radius: 6px;
+  transform-origin: 0% 50%;
+  transform: translate(0, -50%) rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(calc(var(--lift, 0) * 1px));
+}
+.card:hover, .card:focus-visible { --lift: 40; }
+@media (max-width: 900px) { .stack { width: 58vw; } }
 @media (prefers-reduced-motion: reduce) { .stack__inner { animation: none; } }
