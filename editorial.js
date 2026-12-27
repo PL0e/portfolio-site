@@ -113,7 +113,7 @@
     addEventListener("mousemove", e => {
       if (scrollY > innerHeight) return;
       const nx = e.clientX / innerWidth - .5, ny = e.clientY / innerHeight - .5;
-      stack.style.setProperty("--rx", `${-10 - ny * 12}deg`);
+      stack.style.setProperty("--rx", `${24 - ny * 10}deg`);
     }, { passive: true });
   }
 

@@ -361,24 +361,13 @@ section { padding: clamp(72px, 10vw, 140px) var(--gutter) 0; scroll-margin-top: 
 .auto__tabs { display: grid; grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .auto__tabs { grid-template-columns: repeat(2, 1fr); } }
 
-/* Card ring: the stage cards sit on a circle and slowly spin around */
-@property --spin { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
-.stack { perspective: 1900px; width: min(30vw, 440px); --radius: min(30vw, 440px); }
+/* Slow fan: the original sideways stacked deck turns slowly around its centre */
+@property --fan { syntax: "<angle>"; inherits: true; initial-value: -30deg; }
 .stack__inner {
-  transform: rotateX(var(--rx, -10deg)) rotateY(var(--spin));
-  animation: ring-spin 48s linear infinite;
+  transform: rotateX(var(--rx, 24deg)) rotateZ(var(--fan));
+  animation: deck-fan 60s linear infinite;
   transition: none;
 }
 .stack:hover .stack__inner, .stack:focus-within .stack__inner { animation-play-state: paused; }
-@keyframes ring-spin { to { --spin: -360deg; } }
-.card {
-  width: 40%;
-  transform:
-    translate(-50%, -50%)
-    rotateY(calc(var(--i) * 360deg / var(--n)))
-    translateZ(calc(var(--radius) + var(--lift, 0) * 1px));
-}
-.card:hover, .card:focus-visible { --lift: 60; }
-@media (max-width: 900px) { .stack { --radius: 46vw; } .card { width: 44%; } }
-@media (max-width: 600px) { .stack { width: 56vw; --radius: 58vw; } }
+@keyframes deck-fan { from { --fan: -30deg; } to { --fan: 330deg; } }
 @media (prefers-reduced-motion: reduce) { .stack__inner { animation: none; } }
